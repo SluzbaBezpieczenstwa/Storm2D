@@ -1,5 +1,5 @@
 # Storm2D
-
+#Tactical Shooter with a strathegic edge
 Taktyczna gra 2D z widokiem z góry (połączenie Door Kickers i Intravenous), tworzona w Godot 4 w ramach dwóch prac inżynierskich:
 
 - **4693**: proceduralne generowanie budynków (`gen/`),
